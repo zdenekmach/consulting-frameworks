@@ -1,0 +1,11 @@
+{
+  "name": "consulting-frameworks",
+  "version": "1.2.0",
+  "description": "Interactive consulting & behavioral science frameworks — McKinsey 7S, Porter's Five Forces, BCG Matrix, Value Chain, Ansoff, MECE, cognitive bias detection, negotiation, problem diagnosis, manipulation detection",
+  "author": {
+    "name": "Zdenek Machacek"
+  },
+  "homepage": "https://github.com/zdenekmach/claude-code-consulting-frameworks",
+  "repository": "https://github.com/zdenekmach/claude-code-consulting-frameworks",
+  "license": "MIT"
+}
