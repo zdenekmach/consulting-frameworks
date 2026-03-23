@@ -13,7 +13,7 @@ Analyze this text for manipulative techniques: $ARGUMENTS
 - Analyzing marketing materials or press releases
 - Checking own texts before publication (self-audit)
 - Due diligence on partner/investment documents
-- Composable — use AFTER `/critique` for deeper analysis
+- Composable — use after logical argument analysis for deeper insight
 
 ---
 
@@ -182,7 +182,7 @@ Use output template below.
 
 ### 6. Save
 
-- If `10-Projects/.current` exists → `10-Projects/<slug>/outputs/analysis/`
+- Save to `outputs/analysis/` directory
 - Otherwise → same directory as source file
 - Filename: `manipulation-check-<source-slug>-<YYYY-MM-DD>.md`
 
@@ -290,9 +290,7 @@ Use output template below.
 
 ## Related
 
-- `/critique` — Deeper logical analysis of specific arguments
 - `/bias-check` — Check for cognitive biases in decisions (complementary — bias-check focuses on the reader's biases, manipulation-check on the writer's techniques)
-- `/review` — General document quality review
 
 ---
 

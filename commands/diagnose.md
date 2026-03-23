@@ -32,7 +32,7 @@ Diagnose this problem: $ARGUMENTS
 4. **Build sequence** — Select 3-5 commands from the category template. Pre-fill each command's arguments based on the specific problem.
 5. **Manual mode (default):**
    - Save recommendation file with location logic:
-     - If `10-Projects/.current` exists → `10-Projects/<slug>/outputs/analysis/`
+     - Save to `outputs/analysis/` directory
      - Otherwise → `outputs/analysis/` in current directory
      - Filename: `diagnose-<subject-slug>-<YYYY-MM-DD>.md`
    - Display summary to user → done
@@ -53,7 +53,7 @@ Diagnose this problem: $ARGUMENTS
 
 **Sequence:**
 1. `/bias-check` — Check cognitive biases in the proposed approach
-2. `/research` — Find evidence for/against the approach
+2. Gather evidence for/against (use WebSearch or external research tools)
 3. `/mece` — Structure remaining unknowns
 
 **When to use:** Someone proposes a solution and you need to stress-test it before committing resources.
@@ -67,7 +67,7 @@ Diagnose this problem: $ARGUMENTS
 **Sequence:**
 1. `/mece` — Break the problem into manageable pieces
 2. `/7s` — Check organizational alignment (if org-related)
-3. actionable roadmap — Create actionable plan from the structure
+3. Create actionable roadmap — Create actionable plan from the structure
 
 **When to use:** The problem feels too big or too vague to attack directly.
 
@@ -106,7 +106,7 @@ Diagnose this problem: $ARGUMENTS
 **Sequence:**
 1. `/7s` — Assess current organizational state and alignment
 2. `/mece` — Structure the transformation into workstreams
-3. actionable roadmap — Phase the transformation into manageable stages
+3. Create actionable roadmap — Phase the transformation into manageable stages
 
 **When to use:** Large-scale organizational or strategic change initiatives.
 
@@ -149,7 +149,7 @@ Diagnose this problem: $ARGUMENTS
 ## Output
 
 **Format:** Markdown with YAML frontmatter
-**Location:** `10-Projects/<slug>/outputs/analysis/diagnose-<subject>-<date>.md` or `outputs/analysis/`
+**Location:** `outputs/analysis/diagnose-<subject>-<date>.md` or `outputs/analysis/`
 **Type:** `framework-analysis`
 
 ```yaml
@@ -158,7 +158,7 @@ title: "Problem Diagnosis: [Short Problem Title]"
 type: framework-analysis
 subtype: diagnose
 date: YYYY-MM-DD
-project: <slug-from-.current>
+# project: <optional-project-slug>
 framework: Problem Diagnosis
 category: VALIDATE | STRUCTURE | COMPETE | DECIDE | TRANSFORM | PORTFOLIO
 steps_count: <number>

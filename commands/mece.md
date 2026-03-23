@@ -26,7 +26,7 @@ Structure this problem: $ARGUMENTS
 5. **Prioritize** — Which branches matter most? Where's the 80/20?
 6. **Assign actions** — What data/analysis is needed for each branch?
 7. **Save analysis** — Location logic:
-   - If `10-Projects/.current` exists → `10-Projects/<slug>/outputs/analysis/`
+   - Save to `outputs/analysis/` directory
    - Otherwise → `outputs/analysis/` in current directory
    - Filename: `mece-<subject-slug>-<YYYY-MM-DD>.md`
    - Create directory if needed
@@ -146,7 +146,7 @@ After building the tree, rank branches:
 ## Output
 
 **Format:** Markdown with YAML frontmatter
-**Location:** `10-Projects/<slug>/outputs/analysis/mece-<subject>-<date>.md` or `outputs/analysis/`
+**Location:** `outputs/analysis/mece-<subject>-<date>.md` or `outputs/analysis/`
 **Type:** `framework-analysis`
 
 ```yaml
@@ -155,7 +155,7 @@ title: "MECE Analysis: [Problem Statement]"
 type: framework-analysis
 subtype: mece
 date: YYYY-MM-DD
-project: <slug-from-.current>
+# project: <optional-project-slug>
 framework: MECE
 structure_type: issue-tree | hypothesis-tree
 status: draft

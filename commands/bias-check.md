@@ -25,7 +25,7 @@ Check for cognitive biases in: $ARGUMENTS
 5. **Reframe the decision** — Present the debiased perspective
 6. **Source verification** — For each HIGH or CRITICAL severity bias, find at least 1 supporting source (academic paper, case study, or authoritative reference) that documents this bias pattern. Use WebSearch if needed. Include source in output.
 7. **Save analysis** — Location logic:
-   - If `10-Projects/.current` exists → `10-Projects/<slug>/outputs/analysis/`
+   - Save to `outputs/analysis/` directory
    - Otherwise → `outputs/analysis/` in current directory
    - Filename: `bias-check-<subject-slug>-<YYYY-MM-DD>.md`
    - Create directory if needed
@@ -159,7 +159,7 @@ Check for cognitive biases in: $ARGUMENTS
 ## Output
 
 **Format:** Markdown with YAML frontmatter
-**Location:** `10-Projects/<slug>/outputs/analysis/bias-check-<subject>-<date>.md` or `outputs/analysis/`
+**Location:** `outputs/analysis/bias-check-<subject>-<date>.md` or `outputs/analysis/`
 **Type:** `framework-analysis`
 
 ```yaml
@@ -168,7 +168,7 @@ title: "Bias Check: [Decision/Analysis]"
 type: framework-analysis
 subtype: bias-check
 date: YYYY-MM-DD
-project: <slug-from-.current>
+# project: <optional-project-slug>
 framework: Cognitive Bias Check
 biases_detected: <count>
 max_severity: low | medium | high | critical
